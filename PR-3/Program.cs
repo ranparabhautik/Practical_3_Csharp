@@ -4,27 +4,27 @@
 class Laptop
 {
     private string _brand;
-    public string Brand
+    public string Brand // getter and setter for variable
     {
         set { _brand = value; }
         get { return _brand; }
     }
 
     private string _model;
-    public string Model
+    public string Model // getter and setter for variable
     {
         set { _model = value; }
         get { return _model; }
     }
 
-    public void laptopDetails()
+    public void laptopDetails() // method for printing the details of laptop , motherBoardInfo() is private so need to invoke in class only ,so called here.
     {
         Console.WriteLine("Brand : " + _brand);
         Console.WriteLine("Model : " + _model);
         motherBoardInfo();
     }
 
-    private void motherBoardInfo()
+    private void motherBoardInfo() // private method for printing info of mother board
     {
         Console.WriteLine("Mother Board Information");
     }
@@ -33,19 +33,19 @@ class Laptop
 // Inheritance
 class Sponsor
 {
-    protected string owner = "Rakuteen ";
+    protected string owner = "Rakuteen "; 
 }
 
 class Team : Sponsor
 {
     private string teamName;
 
-    public Team(string tm)
+    public Team(string tm) // constructor for assigning the taemname
     {
         teamName = tm;
     }
 
-    public string printInfo()
+    public string printInfo() // method for priting the name of sponser and teamname
     {
         return owner + "Sponsor of " + teamName;
     }
@@ -54,7 +54,7 @@ class Team : Sponsor
 // Polymorphism
 class Bird
 {
-    public virtual void voice()
+    public virtual void voice()  
     {
         Console.WriteLine("Turr Turr");
     }
